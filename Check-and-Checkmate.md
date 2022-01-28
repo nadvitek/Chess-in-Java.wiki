@@ -1,4 +1,3 @@
-# Check and Checkmate
 <b>Check</b> happens in the situations when one of the players attacks the king of the enemy player. In this case, the player has with the attacked king 3 options:
 1. Move with the king on the tile that is not attacked by the enemy player.
 2. Put some of his pieces between the king and the attacking piece.
