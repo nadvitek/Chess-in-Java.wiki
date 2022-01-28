@@ -7,7 +7,7 @@ As a topic of my semestral work I chose <b>Chess</b>. It is a desk game, where e
 <li>[Rules](https://github.com/nadvitek/Chess-in-Java/wiki/Rules)</li>
 <li>[Special Moves](https://github.com/nadvitek/Chess-in-Java/wiki/Special-Moves)</li>
 </ul>
-
+[Google](https://www.google.com/?client=safari)
 <h2>Class Diagram</h2>
 <b>The whole project</b>
 ![whole_with_dependencies](uploads/be648e20ce283f506b984d3cef1f59b9/whole_with_dependencies.png)
