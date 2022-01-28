@@ -3,7 +3,7 @@ As a topic of my semestral work I chose <b>Chess</b>. It is a desk game, where e
 <br>
 ## Everything you need to know about chess
 * [Pieces](https://github.com/nadvitek/Chess-in-Java/wiki/Pieces)
-* [Terms](https://github.com/nadvitek/Chess-in-Java/wiki/Check-and-Checkmate)
+* [Check and Checkmate](https://github.com/nadvitek/Chess-in-Java/wiki/Check-and-Checkmate)
 * [Rules](https://github.com/nadvitek/Chess-in-Java/wiki/Rules)
 * [Special Moves](https://github.com/nadvitek/Chess-in-Java/wiki/Special-Moves)
 ## Class Diagram
