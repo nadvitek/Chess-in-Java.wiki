@@ -93,4 +93,4 @@ As a topic of my semestral work I chose <b>Chess</b>. It is a desk game, where e
 </ul>
 </ul>
 <h2>Spend time</h2>
-![image](uploads/51ed7ddbbabbc93cb6097c7d3c29f87b/image.png)
+![](https://gitlab.fel.cvut.cz/B202_B0B36PJV/nademvit/-/wikis/uploads/51ed7ddbbabbc93cb6097c7d3c29f87b/image.png)
