@@ -2,10 +2,10 @@
 As a topic of my semestral work I chose <b>Chess</b>. It is a desk game, where everything depends on the strategy of players. The goal of the game is to give the enemy player <b>Checkmate</b> that means to give enemy king <b>Check</b> so he can't move anywhere else and can't put any other figure between him and the attacking piece.<br>
 <br>
 <ul><h2>Everything you need to know about chess</h2>
-<li>Pieces</li>
-<li>Terms</li>
-<li>Rules</li>
-<li>Special Moves</li>
+<li>[Pieces](https://github.com/nadvitek/Chess-in-Java/wiki/Pieces)</li>
+<li>[Terms](https://github.com/nadvitek/Chess-in-Java/wiki/Terms)</li>
+<li>[Rules](https://github.com/nadvitek/Chess-in-Java/wiki/Rules)</li>
+<li>[Special Moves](https://github.com/nadvitek/Chess-in-Java/wiki/Special-Moves)</li>
 </ul>
 
 <h2>Class Diagram</h2>
