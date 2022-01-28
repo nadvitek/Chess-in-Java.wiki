@@ -93,4 +93,5 @@ As a topic of my semestral work I chose <b>Chess</b>. It is a desk game, where e
 </ul>
 </ul>
 <h2>Spend time</h2>
+![](https://github.com/nadvitek/Chess-in-Java/blob/main/wiki_images/whole_with_dependencies.png)
 
