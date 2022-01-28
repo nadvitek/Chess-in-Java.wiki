@@ -1,4 +1,3 @@
-<h1>Chess</h1>
 <h1>Vít Nademlejnský</h1>
 As a topic of my semestral work I chose <b>Chess</b>. It is a desk game, where everything depends on the strategy of players. The goal of the game is to give the enemy player <b>Checkmate</b> that means to give enemy king <b>Check</b> so he can't move anywhere else and can't put any other figure between him and the attacking piece.<br>
 <br>
