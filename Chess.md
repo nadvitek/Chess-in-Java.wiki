@@ -93,4 +93,4 @@ As a topic of my semestral work I chose <b>Chess</b>. It is a desk game, where e
 </ul>
 </ul>
 <h2>Spend time</h2>
-/Users/vitnademlejnsky/Desktop/Screenshot at Jan 28 11-51-34.png
+
